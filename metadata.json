@@ -1,0 +1,6 @@
+{
+  "name": "Speak English – Learn with AI",
+  "description": "A personal AI English teacher for Hindi-speaking learners progressing from Beginner to Advanced over 90 days with daily lessons, voice practice, quizzes, real-life conversations, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
